@@ -1,8 +1,20 @@
+<div align="center">
+
 # MakHosFish
 
+**A Stockfish-class engine for Thai checkers (หมากฮอส / Makhos / Thai Draughts)**
+
 [![ci](https://github.com/siravidthongsook/makhosfish/actions/workflows/ci.yml/badge.svg)](https://github.com/siravidthongsook/makhosfish/actions/workflows/ci.yml)
+[![codeql](https://github.com/siravidthongsook/makhosfish/actions/workflows/codeql.yml/badge.svg)](https://github.com/siravidthongsook/makhosfish/actions/workflows/codeql.yml)
 [![license: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](LICENSE)
 [![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C.svg)](CMakeLists.txt)
+
+| | | | |
+| :-: | :-: | :-: | :-: |
+| **2.7–3.6M nodes/s** | **perft(9) = 114,530,830** | **E2 vs E1: +102 Elo** | **9.7M training positions** |
+| search speed | cross-checked vs an independent generator | 1,000 self-play games @ depth 6 | from 120k self-play games |
+
+</div>
 
 A **Stockfish-class engine for Thai checkers (หมากฮอส / Makhos / Thai Draughts)**.
 There is no dedicated super-strong makhos engine today — this project aims to be the first.
@@ -19,6 +31,8 @@ There is no dedicated super-strong makhos engine today — this project aims to 
 > **Thai is the product.** Other draughts variants (English, Russian, Brazilian, …) are supported
 > only as a perft cross-check harness to validate the generic move generator, never as a goal.
 > 10×10 International does not fit the 32-bit board and is out of scope. See [`spec.md`](spec.md).
+
+**Contents** · [Rules](#rules-implemented-thai) · [Quickstart](#quickstart) · [Evaluation stages](#evaluation-stages) · [Strength](#strength) · [Protocol (TCI v1)](#protocol-tci-v1) · [Project layout](#project-layout) · [Status](#status)
 
 ## Rules implemented (Thai)
 
